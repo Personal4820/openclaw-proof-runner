@@ -1,0 +1,44 @@
+# Dependencies, build output and caches: rebuilt by a command, never committed
+node_modules/
+dist/
+build/
+.next/
+.vinext/
+.wrangler/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+*.tsbuildinfo
+*.log
+
+# Secrets stay on this machine
+.env
+.env.*
+!.env.example
+.secrets/
+*.pem
+*.key
+*.p12
+*.pass
+*.token
+.*-token
+*credentials*.json
+
+# Local state and editor leftovers
+.claude/
+.agent/
+*.heartbeat
+*.bak
+*.bak-*
+*.tmp
+.DS_Store
+
+# Archives are deliveries: attach them to a GitHub Release instead
+*.zip
+*.tar.gz
+*.tgz
